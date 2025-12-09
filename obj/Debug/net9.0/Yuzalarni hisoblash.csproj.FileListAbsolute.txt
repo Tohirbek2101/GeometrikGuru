@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Dasturlash\0 ta junior\Yuzalarni hisoblash\bin\Debug\net9.0\Yuzalarni hisoblash.exe
+C:\Users\User\Desktop\Dasturlash\0 ta junior\Yuzalarni hisoblash\bin\Debug\net9.0\Yuzalarni hisoblash.deps.json
+C:\Users\User\Desktop\Dasturlash\0 ta junior\Yuzalarni hisoblash\bin\Debug\net9.0\Yuzalarni hisoblash.runtimeconfig.json
+C:\Users\User\Desktop\Dasturlash\0 ta junior\Yuzalarni hisoblash\bin\Debug\net9.0\Yuzalarni hisoblash.dll
+C:\Users\User\Desktop\Dasturlash\0 ta junior\Yuzalarni hisoblash\bin\Debug\net9.0\Yuzalarni hisoblash.pdb
+C:\Users\User\Desktop\Dasturlash\0 ta junior\Yuzalarni hisoblash\obj\Debug\net9.0\Yuzalarni hisoblash.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Dasturlash\0 ta junior\Yuzalarni hisoblash\obj\Debug\net9.0\Yuzalarni hisoblash.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Dasturlash\0 ta junior\Yuzalarni hisoblash\obj\Debug\net9.0\Yuzalarni hisoblash.AssemblyInfo.cs
+C:\Users\User\Desktop\Dasturlash\0 ta junior\Yuzalarni hisoblash\obj\Debug\net9.0\Yuzalarni hisoblash.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Dasturlash\0 ta junior\Yuzalarni hisoblash\obj\Debug\net9.0\Yuzalarni hisoblash.dll
+C:\Users\User\Desktop\Dasturlash\0 ta junior\Yuzalarni hisoblash\obj\Debug\net9.0\refint\Yuzalarni hisoblash.dll
+C:\Users\User\Desktop\Dasturlash\0 ta junior\Yuzalarni hisoblash\obj\Debug\net9.0\Yuzalarni hisoblash.pdb
+C:\Users\User\Desktop\Dasturlash\0 ta junior\Yuzalarni hisoblash\obj\Debug\net9.0\Yuzalarni hisoblash.genruntimeconfig.cache
+C:\Users\User\Desktop\Dasturlash\0 ta junior\Yuzalarni hisoblash\obj\Debug\net9.0\ref\Yuzalarni hisoblash.dll
