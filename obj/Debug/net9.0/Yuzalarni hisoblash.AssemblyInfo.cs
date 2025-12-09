@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Yuzalarni hisoblash")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8ae32519e4fa69bcd65d2518011c566d5c30d9dc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Yuzalarni hisoblash")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Yuzalarni hisoblash")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
